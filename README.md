@@ -1,5 +1,5 @@
 ## Hi there 👋
-你好
+你好，我是一個坑太多導致快破產的人
 
 <img width="425" height="592" alt="催眠麥克風2" src="https://github.com/user-attachments/assets/3fecb764-32eb-4726-9453-6dedd64dd6c9" />
 <!--
